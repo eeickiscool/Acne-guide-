@@ -1,0 +1,131 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Acne Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Acne Guide</h1>
+    <p>Find your acne type. Learn causes, treatment, and product advice.</p>
+    <nav>
+      <a href="#types">Types</a>
+      <a href="#how-to-find">Find Your Type</a>
+      <a href="#treatment">How to Fight It</a>
+      <a href="#products">Products</a>
+      <a href="#korean">Korean Skin Care</a>
+      <a href="#photos">Photos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="types" class="card">
+      <h2>Main acne types</h2>
+      <ul>
+        <li><strong>Comedonal</strong>, blackheads and whiteheads. Mostly clogged pores.  [oai_citation:0‡DermNet®](https://dermnetnz.org/topics/acne?utm_source=chatgpt.com)</li>
+        <li><strong>Papulopustular</strong>, red bumps and pus spots. This is inflammatory acne.  [oai_citation:1‡DermNet®](https://dermnetnz.org/topics/acne?utm_source=chatgpt.com)</li>
+        <li><strong>Nodulocystic</strong>, deep large lumps. This causes scars if untreated.  [oai_citation:2‡DermNet®](https://dermnetnz.org/topics/acne?utm_source=chatgpt.com)</li>
+      </ul>
+    </section>
+<section id="how-to-find" class="card">
+  <h2>How to find your acne type</h2>
+  <ol>
+    <li>Look at your skin in good light.</li>
+    <li>If most bumps are blackheads or whiteheads, your type is comedonal.</li>
+    <li>If most bumps are red or have pus, your type is inflammatory.</li>
+    <li>If lumps are large and painful under the skin, your type is nodulocystic.</li>
+    <li>If you are unsure, take photos and show a clinician.</li>
+  </ol>
+</section>
+
+<section id="causes" class="card">
+  <h2>Causes</h2>
+  <ul>
+    <li>Excess oil production from your sebaceous glands.  [oai_citation:3‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2405580823001590?utm_source=chatgpt.com)</li>
+    <li>Dead skin cells that block pores.  [oai_citation:4‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2405580823001590?utm_source=chatgpt.com)</li>
+    <li>Bacterial growth inside hair follicles.  [oai_citation:5‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2405580823001590?utm_source=chatgpt.com)</li>
+    <li>Inflammation that makes bumps red or painful.  [oai_citation:6‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2405580823001590?utm_source=chatgpt.com)</li>
+    <li>Hormones, genetics, diet, and stress affect severity.  [oai_citation:7‡SpringerLink](https://link.springer.com/article/10.1007/s10096-024-04984-8?utm_source=chatgpt.com)</li>
+  </ul>
+</section>
+
+<section id="treatment" class="card">
+  <h2>How to fight acne</h2>
+  <p>Treatments depend on type and severity. Start early to avoid scars. For most cases follow evidence based options below.  [oai_citation:8‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com) [oai_citation:9‡PubMed](https://pubmed.ncbi.nlm.nih.gov/38300170/?utm_source=chatgpt.com)</p>
+  <ul>
+    <li>Comedonal: topical retinoids, salicylic acid, gentle exfoliation.  [oai_citation:10‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com)</li>
+    <li>Inflammatory: benzoyl peroxide, topical retinoids, topical antibiotics when needed.  [oai_citation:11‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com)</li>
+    <li>Moderate to severe: oral doxycycline or other systemic options, or isotretinoin for severe scarring cases.  [oai_citation:12‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com) [oai_citation:13‡PubMed](https://pubmed.ncbi.nlm.nih.gov/38300170/?utm_source=chatgpt.com)</li>
+    <li>Always use sunscreen during treatment that increases skin sensitivity.</li>
+  </ul>
+</section>
+
+<section id="products" class="card">
+  <h2>Products, good and bad</h2>
+  <p>Use non comedogenic, simple formulas. Avoid heavy oils and pore clogging ingredients.</p>
+  <h3>Good ingredients</h3>
+  <ul>
+    <li>Benzoyl peroxide, kills acne bacteria.  [oai_citation:14‡American Academy of Dermatology](https://www.aad.org/member/clinical-quality/guidelines/acne?utm_source=chatgpt.com)</li>
+    <li>Salicylic acid, unclogs pores and exfoliates.  [oai_citation:15‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com)</li>
+    <li>Topical retinoids, normalize skin cell turnover.  [oai_citation:16‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com)</li>
+    <li>Azelaic acid, reduces inflammation and redness.  [oai_citation:17‡JAAD](https://www.jaad.org/article/S0190-9622%2823%2903389-3/fulltext?utm_source=chatgpt.com)</li>
+    <li>Niacinamide, soothes and helps sebum control.  [oai_citation:18‡ELLE](https://www.elle.com/beauty/makeup-skin-care/g61926165/best-korean-skincare-for-acne/?utm_source=chatgpt.com)</li>
+  </ul>
+  <h3>Bad ingredients</h3>
+  <ul>
+    <li>Heavy mineral oils and thick creams that block pores.</li>
+    <li>Fragrance layered into every product, it can irritate sensitive skin.</li>
+    <li>Harsh scrubs that damage the barrier and increase inflammation.</li>
+  </ul>
+</section>
+
+<section id="korean" class="card">
+  <h2>Korean skin care for acne</h2>
+  <p>Korean products focus on gentle barrier repair and anti inflammation ingredients. Use them after clearing acne active treatments.  [oai_citation:19‡ELLE](https://www.elle.com/beauty/makeup-skin-care/g61926165/best-korean-skincare-for-acne/?utm_source=chatgpt.com)</p>
+  <ul>
+    <li>Cleanser, gentle low foam formula. Use twice daily if your skin tolerates it.</li>
+    <li>Toner with BHA or niacinamide for oily skin.</li>
+    <li>Serums with centella asiatica or snail mucin to soothe and repair.  [oai_citation:20‡ELLE](https://www.elle.com/beauty/makeup-skin-care/g61926165/best-korean-skincare-for-acne/?utm_source=chatgpt.com)</li>
+    <li>Spot treatment with salicylic acid or benzoyl peroxide for active spots.  [oai_citation:21‡American Academy of Dermatology](https://www.aad.org/member/clinical-quality/guidelines/acne?utm_source=chatgpt.com)</li>
+    <li>Lightweight oil free moisturizers, restore barrier without clogging pores.</li>
+  </ul>
+</section>
+
+<section id="photos" class="card">
+  <h2>Photos of acne types</h2>
+  <p>Download these sample images and place them in images/ folder. File names are below.</p>
+  <div class="photo-grid">
+    <figure>
+      <img src="images/comedonal.jpg" alt="Comedonal acne">
+      <figcaption>Comedonal acne, blackheads and whiteheads.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/papulopustular.jpg" alt="Papulopustular acne">
+      <figcaption>Papulopustular acne, red bumps and pustules.</figcaption>
+    </figure>
+    <figure>
+      <img src="images/nodulocystic.jpg" alt="Nodulocystic acne">
+      <figcaption>Nodulocystic acne, deep nodules and cysts.</figcaption>
+    </figure>
+  </div>
+  <p>Image sources listed below. Use only these images for study and attribution.</p>
+</section>
+
+<section id="notes" class="card">
+  <h2>Notes</h2>
+  <ul>
+    <li>If your acne causes pain, heavy scarring, or social distress, see a clinician.</li>
+    <li>Do a patch test when you try a new product.</li>
+    <li>Stick to one new product at a time for two weeks to check reaction.</li>
+  </ul>
+</section>
+  </main>
+  <footer class="site-footer">
+    <p>Sources shown on this page. Use images only with proper attribution.</p>
+    <p>© 2025 Acne Guide</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
